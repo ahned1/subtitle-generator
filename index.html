@@ -36,6 +36,7 @@
   .btn svg{width:20px;height:20px}
   .btn.ghost{background:var(--chip);color:var(--accent-2)}
   .btn.ghost:hover{background:#2c2c2c}
+  .btn:not(.ghost) .size{color:rgba(255,255,255,.75)}
   .size{color:var(--muted);font-size:.9rem;margin-inline-start:6px;direction:ltr;display:inline-block}
   .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
   .hint{margin-top:16px;font-size:.92rem;color:var(--muted);line-height:1.8}
@@ -159,8 +160,9 @@
   }
 
   function render(sizes, version){
-    if(version) document.getElementById("ver").textContent = "الإصدار " + version.replace(/^v/i,"");
-    else document.getElementById("ver").style.display = "none";
+    var v = document.getElementById("ver");
+    v.textContent = version ? "الإصدار " + version.replace(/^v/i,"") : "";
+    v.style.display = version ? "" : "none";
 
     // list of every file
     var all = document.getElementById("all"); all.innerHTML = "";
