@@ -6,7 +6,7 @@ Turn any audio or video file into ready-to-edit subtitles (SRT / ASS / VTT / TXT
 
 ## التحميل / Download
 
-**صفحة التحميل:** https://ahned1.github.io/subtitle-generator/
+**التحميل من الموقع:** https://ahmedshehatastudio.com/
 
 | النظام | الملف |
 |---|---|
